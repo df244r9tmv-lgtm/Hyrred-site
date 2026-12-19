@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hyrred | Recruitment for architecture, interior and engineering firms in Mumbai</title>
 <meta name="description" content="Hyrred HR Services finds architects, interior designers and engineers for design and consultancy firms in Mumbai. Screened profiles in 48 to 72 hours. You pay only when someone joins.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -20,7 +21,10 @@ a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 header.top{position:sticky;top:0;z-index:10;background:rgba(250,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-family:var(--serif);font-weight:600;font-size:26px;letter-spacing:.5px;text-decoration:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:38px;height:38px;display:block}
+.logo .word{font-family:var(--serif);font-weight:600;font-size:25px;letter-spacing:1px;line-height:1}
+.logo .tag{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:3px}
 .logo span{color:var(--accent)}
 .nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
 .nav ul a{text-decoration:none;color:var(--muted);font-size:15px}
@@ -77,7 +81,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 <header class="top">
   <div class="wrap nav">
-    <a class="logo" href="#">HYRR<span>ED</span></a>
+    <a class="logo" href="#" aria-label="Hyrred home"><img src="logo.svg" alt=""><span><span class="word">HYRR<span>ED</span></span><span class="tag">Design &amp; build hiring</span></span></a>
     <ul>
       <li><a href="#roles">Roles</a></li>
       <li><a href="#process">How we work</a></li>
