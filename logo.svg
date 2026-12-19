@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hyrred mark">
-  <rect width="64" height="64" rx="14" fill="#b4532a"/>
-  <path d="M19 16v32M45 16v32" stroke="#faf7f2" stroke-width="6" stroke-linecap="round"/>
-  <path d="M19 32h17" stroke="#faf7f2" stroke-width="6" stroke-linecap="round"/>
-  <path d="M33 25l7 7-7 7" fill="none" stroke="#faf7f2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hyrred mark: an H drawn as a floor plan with a door opening">
+  <rect width="64" height="64" rx="12" fill="#1f2a37"/>
+  <g fill="none" stroke="#f4efe6" stroke-linecap="square">
+    <!-- the two walls of the H -->
+    <path d="M18 13v38M46 13v38" stroke-width="6"/>
+    <!-- crossbar wall with a doorway gap -->
+    <path d="M18 32h6" stroke-width="5"/>
+    <path d="M40 32h6" stroke-width="5"/>
+  </g>
+  <!-- door leaf and swing, the architect's plan symbol for an opening -->
+  <path d="M40 32V16" stroke="#d9773f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M24 32A16 16 0 0 1 40 16" fill="none" stroke="#d9773f" stroke-width="1.6" stroke-dasharray="2.2 2.4"/>
+  <!-- dimension tick, a nod to drawings -->
+  <path d="M18 57h28M18 55v4M46 55v4" stroke="#f4efe6" stroke-opacity=".35" stroke-width="1"/>
 </svg>
