@@ -97,6 +97,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .wa-note{color:var(--muted);font-size:14px;margin-top:10px}
 .li-float{position:fixed;left:18px;bottom:18px;z-index:30;display:flex;align-items:center;gap:8px;background:#0A66C2;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .li-float:hover{background:#004182}
+@media (max-width:520px){
+  .wa-float,.li-float{width:52px;height:52px;padding:0;justify-content:center;border-radius:50%;bottom:16px}
+  .wa-float span,.li-float span{display:none}
+  .wa-float{right:16px}.li-float{left:16px}
+  footer{padding-bottom:88px}
+}
 </style>
 </head>
 <body>
