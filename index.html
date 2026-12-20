@@ -33,7 +33,10 @@ header.top{position:sticky;top:0;z-index:10;background:rgba(251,252,250,.92);bac
 .btn:hover{background:var(--accent-dark)}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:#fff}
-.hero{padding:96px 0 80px}
+.hero{padding:72px 0 80px}
+.hero-top{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-art{width:100%;height:auto;display:block}
+@media (max-width:820px){.hero-top{grid-template-columns:1fr;gap:28px}.hero{padding-top:40px}}
 .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:13px;color:var(--accent);font-weight:600}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,6vw,64px);line-height:1.08;margin:16px 0 24px;max-width:15ch}
 .lede{font-size:20px;color:var(--muted);max-width:56ch;margin:0 0 32px}
@@ -107,12 +110,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 <main>
   <div class="wrap hero">
+    <div class="hero-top">
+    <div>
     <div class="eyebrow">Hyrred HR Services · Mumbai</div>
     <h1>Architects and designers, hired faster.</h1>
     <p class="lede">We recruit for architecture, interior design and engineering consultancies in Mumbai. Send us a role and you get screened profiles within 48 to 72 hours. You pay only when someone joins.</p>
     <div class="cta">
       <a class="btn" href="#contact">Share a role</a>
       <a class="btn ghost" href="#process">How we work</a>
+    </div>
+    </div>
+    <img class="hero-art" src="hero.svg" alt="An architect's desk with a floor plan, a building drawing and a shortlisted candidate" width="560" height="460">
     </div>
     <div class="facts">
       <div class="fact"><b>48–72 hrs</b><span>to your first shortlist</span></div>
