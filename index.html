@@ -60,7 +60,8 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,42px);line-
 .term b{display:block;font-size:18px;margin-bottom:4px}
 .term span{color:var(--muted);font-size:16px}
 .clients{display:flex;flex-wrap:wrap;gap:14px}
-.client{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:12px 22px;font-weight:500}
+.clients img{height:72px;width:auto;max-width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 18px;object-fit:contain}
+.clients{align-items:center;gap:18px}
 .contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
 @media (max-width:820px){.contact{grid-template-columns:1fr}}
 @media (max-width:820px){
@@ -174,9 +175,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <h2>Firms we've hired for</h2>
       <p class="sub">Architecture and engineering practices across Mumbai.</p>
       <div class="clients">
-        <div class="client">KNS Architects</div>
-        <div class="client">YMS Consulting Engineers</div>
-        <div class="client">D M Consulting Engineers</div>
+        <img src="clients/kns.png" alt="KNS Architects" loading="lazy">
+        <img src="clients/pda.png" alt="Pankaj Dharkar &amp; Associates" loading="lazy">
+        <img src="clients/yms.png" alt="YMS Consulting Engineers" loading="lazy">
       </div>
     </div>
   </section>
